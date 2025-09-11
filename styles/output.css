@@ -394,6 +394,12 @@
   .bg-white {
     background-color: var(--color-white);
   }
+  .bg-\[url\(\'\.\/src\/assets\/image\/\/bguber\.png\'\)\] {
+    background-image: url('./src/assets/image//bguber.png');
+  }
+  .bg-\[url\(\'\.\/src\/assets\/image\/bguber\.png\'\)\] {
+    background-image: url('./src/assets/image/bguber.png');
+  }
   .bg-\[url\(\'\/src\/assets\/image\/bg-city\.png\'\)\] {
     background-image: url('/src/assets/image/bg-city.png');
   }
